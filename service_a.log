@@ -1,0 +1,26 @@
+2025-10-17 13:36:15,056 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8001
+2025-10-17 13:36:15,057 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-17 13:36:55,566 - INFO - 200 OK: Returned value=80
+2025-10-17 13:36:55,566 - INFO - 127.0.0.1 - - [17/Oct/2025 13:36:55] "GET /data HTTP/1.1" 200 -
+2025-10-17 13:38:06,815 - INFO - 200 OK: Returned value=38
+2025-10-17 13:38:06,815 - INFO - 127.0.0.1 - - [17/Oct/2025 13:38:06] "GET /data HTTP/1.1" 200 -
+2025-10-17 13:38:09,419 - INFO - 200 OK: Returned value=66
+2025-10-17 13:38:09,419 - INFO - 127.0.0.1 - - [17/Oct/2025 13:38:09] "GET /data HTTP/1.1" 200 -
+2025-10-17 13:38:11,784 - ERROR - 500 ERROR: Simulated internal server error. Service will shut down.
+2025-10-17 13:38:18,843 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8001
+2025-10-17 13:38:18,844 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-17 14:33:58,397 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8001
+2025-10-17 14:33:58,397 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-17 14:34:31,077 - INFO - 200 OK: Returned value=82
+2025-10-17 14:34:31,078 - INFO - 127.0.0.1 - - [17/Oct/2025 14:34:31] "GET /data HTTP/1.1" 200 -
+2025-10-17 14:34:41,586 - INFO - 200 OK: Returned value=85
+2025-10-17 14:34:41,586 - INFO - 127.0.0.1 - - [17/Oct/2025 14:34:41] "GET /data HTTP/1.1" 200 -
+2025-10-17 14:35:14,321 - ERROR - 500 ERROR: Simulated internal server error. Service will shut down.
+2025-10-17 14:35:21,076 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8001
+2025-10-17 14:35:21,076 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-17 14:36:43,234 - INFO - 200 OK: Returned value=95
+2025-10-17 14:36:43,234 - INFO - 127.0.0.1 - - [17/Oct/2025 14:36:43] "GET /data HTTP/1.1" 200 -

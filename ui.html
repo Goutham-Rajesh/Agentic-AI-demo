@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Microservice UI</title>
+</head>
+<body>
+<h2>Microservice UI</h2>
+<button onclick="callService()">Call Service B</button>
+<pre id="result"></pre>
+
+<script>
+async function callService() {
+    const resEl = document.getElementById("result");
+    resEl.innerText = "Calling Service B...";
+    try {
+        const res = await fetch("http://127.0.0.1:8002/process");
+        const text = await res.text();
+        if (!res.ok) {
+            resEl.innerText = `Error ${res.status}: ${text}`;
+        } else {
+            resEl.innerText = text;
+        }
+    } catch (e) {
+        resEl.innerText = "Failed to reach Service B: " + e;
+    }
+}
+</script>
+</body>
+</html>

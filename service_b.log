@@ -1,0 +1,27 @@
+2025-10-17 13:36:21,187 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8002
+2025-10-17 13:36:21,192 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-17 13:36:55,060 - INFO - Calling Service A...
+2025-10-17 13:36:55,569 - INFO - Processed successfully: {'processed_value': 160, 'from': 'Service B'}
+2025-10-17 13:36:55,569 - INFO - 127.0.0.1 - - [17/Oct/2025 13:36:55] "GET /process HTTP/1.1" 200 -
+2025-10-17 13:38:06,311 - INFO - Calling Service A...
+2025-10-17 13:38:06,815 - INFO - Processed successfully: {'processed_value': 76, 'from': 'Service B'}
+2025-10-17 13:38:06,837 - INFO - 127.0.0.1 - - [17/Oct/2025 13:38:06] "GET /process HTTP/1.1" 200 -
+2025-10-17 13:38:08,916 - INFO - Calling Service A...
+2025-10-17 13:38:09,419 - INFO - Processed successfully: {'processed_value': 132, 'from': 'Service B'}
+2025-10-17 13:38:09,419 - INFO - 127.0.0.1 - - [17/Oct/2025 13:38:09] "GET /process HTTP/1.1" 200 -
+2025-10-17 13:38:11,264 - INFO - Calling Service A...
+2025-10-17 13:38:11,823 - ERROR - Service B exception: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-10-17 13:38:11,823 - INFO - 127.0.0.1 - - [17/Oct/2025 13:38:11] "[35m[1mGET /process HTTP/1.1[0m" 500 -
+2025-10-17 14:34:02,716 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8002
+2025-10-17 14:34:02,716 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-17 14:34:30,564 - INFO - Calling Service A...
+2025-10-17 14:34:31,078 - INFO - Processed successfully: {'processed_value': 164, 'from': 'Service B'}
+2025-10-17 14:34:31,078 - INFO - 127.0.0.1 - - [17/Oct/2025 14:34:31] "GET /process HTTP/1.1" 200 -
+2025-10-17 14:35:13,816 - INFO - Calling Service A...
+2025-10-17 14:35:14,355 - ERROR - Service B exception: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-10-17 14:35:14,355 - INFO - 127.0.0.1 - - [17/Oct/2025 14:35:14] "[35m[1mGET /process HTTP/1.1[0m" 500 -
+2025-10-17 14:36:42,720 - INFO - Calling Service A...
+2025-10-17 14:36:43,237 - INFO - Processed successfully: {'processed_value': 190, 'from': 'Service B'}
+2025-10-17 14:36:43,237 - INFO - 127.0.0.1 - - [17/Oct/2025 14:36:43] "GET /process HTTP/1.1" 200 -
