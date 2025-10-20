@@ -12,7 +12,7 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain.agents import Tool, initialize_agent, AgentType
 
 # --- Configuration (hardcoded key, for demo) ---
-GOOGLE_API_KEY = "AIzaSyCeg3vo1SDIF3uPMoj-NHIrRvBlRxd9Y8E"
+GOOGLE_API_KEY = "##############"
 GEMINI_MODEL = "gemini-2.5-flash"  # or a suitable variant
 # The log path that Service A uses
 LOG_PATH = Path("service_a.log")
